@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Catwalk Studio One",
+  "description": "A powerful hybrid image editing tool using Chutes.ai Qwen model with multi-token rotation and auto-retry capabilities.",
+  "requestFramePermissions": []
+}
